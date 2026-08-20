@@ -1,0 +1,20 @@
+{
+    "8447188103": {
+        "accounts": {
+            "+905394741773": {
+                "api_id": 31902729,
+                "api_hash": "8aab8a106f8983ff1b45e526d427f4b3",
+                "session_name": "session_8447188103_905394741773"
+            }
+        },
+        "active_account": "+905394741773",
+        "message_list": [
+            "FELİX META\n\n⚡️Lisanslı Oto Gruplara Mesaj Gönderme Botu Mevcuttur⚡️\n👑Piyasada tek👑\n\nMeta Ads Reklamlarınız çıkılır 📱\n\nFb&Instagram hesapları bulunur📱\n\nTicaret Grupları (Klasör + bağlantı) \n\n💻Sadece kripto ile ödeme🤑\n\n✅ İYİ ÇALIŞMALAR ⚡️👑"
+        ],
+        "delay_sec_min": 10,
+        "delay_sec_max": 10,
+        "delay_minutes": 30,
+        "daily_limit": 500,
+        "sent_today": 237
+    }
+}
