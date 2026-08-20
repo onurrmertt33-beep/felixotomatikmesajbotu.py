@@ -1,12 +1,4 @@
-# requirements.txt içeriğini oluşturuyoruz
-requirements_content = """pyrogram
+pyrogram
 tgcrypto
 requests
 aiohttp
-"""
-
-# Dosyayı yaz
-with open("requirements.txt", "w") as f:
-    f.write(requirements_content)
-
-print("requirements.txt dosyası oluşturuldu.")
